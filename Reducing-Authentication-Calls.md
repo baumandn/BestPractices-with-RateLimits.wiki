@@ -9,17 +9,22 @@ An Authentication Token generated for a Vault environment using an authenticatio
 When our `httpConnector` class is first created we declare some Private String variables in order to hold the authentication token as well as the environment URL for our subsequent API calls. 
 
 ```
+	//Enter your environment URL
+	private String environment =  "{enter your Vault URL}";
+	
+	//Initiate Strings for storing authentication token and API version URL
 	private String auth;
 	private String versionURL;
-	private String environment =  "{enter your Vault URL}";
 ```
 
 Using your entered user and environment information the `vaultAuthGen` method builds the authentication URL and when it received a successful response writes the returned authentication string as our `auth` value.
 
 ```
-		//Enter user and environment information
+		//Enter user information
 		String user = "{enter your Vault username}";
 		String pass = "{enter your Vault password}";
+		
+		System.out.println("Starting Authentication");
 		
 		//Set full call URL for authentication
 		String callUrl = environment + "/api/v19.2/auth";
@@ -46,6 +51,7 @@ Using your entered user and environment information the `vaultAuthGen` method bu
 				System.out.println("Authentication Successful");
 				
 			}
+...
 ```
 
 Now `auth` can be used for all subsequent API calls, as seen in our `getVersions` method.
