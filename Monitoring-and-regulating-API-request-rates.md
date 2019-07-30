@@ -6,7 +6,7 @@ Vault API responses include HTTP header data containing the current remaining nu
 * Compare Burst Limit and Daily Limit headers to find the percentage of each limit currently used for every response.
 * Set a delay when 75% of Burst limit or 50% of Daily limit remains, or 50% of Burst limit or 25% of Daily limit remains.
 
-## Method Logic
+## API Limit Check Logic
 The `checkAPILimits` method is called at the end of any API request the program makes to Vault and is passed the `HttpURLConnection` data type from the API call made as the `connector` variable. It then pulls the required header information, storing them as doubles, and calculates the current percentage remaining with the below code.
 
 ```		
