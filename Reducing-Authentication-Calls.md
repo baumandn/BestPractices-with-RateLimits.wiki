@@ -85,7 +85,7 @@ We then store this scheduled service data in our `main` method while performing 
 ```
 		ScheduledExecutorService stayAlive = callMaker.vaultAuthKeepAlive();
 ...
-{Perform your desired processes here. Ending with any further API calls to Vault which might need to be made}
+{Perform your desired processes here while token stays valid}
 ...
 		callMaker.vaultStopKeepAlive(stayAlive);
 ```
