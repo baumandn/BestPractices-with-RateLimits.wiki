@@ -28,4 +28,4 @@ This project runs in your local IDE and connects to a Vault based on your entere
 		String pass = "{enter your Vault password}";
 ```
 
-This project uses `com.bauman.bestPractices.rateLimitBestPractices` as the main class. This class calls the methods in `com.bauman.httpComs.httpConnector` in order to connect to Vault using the API.
+This project uses `com.bauman.bestPractices.rateLimitBestPractices` to house the main method, which class calls the methods in `com.bauman.httpComs.httpConnector` in order to connect to Vault using the API.
