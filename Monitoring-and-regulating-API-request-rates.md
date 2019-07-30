@@ -10,15 +10,15 @@ Vault API responses include HTTP header data containing the current remaining nu
 The `checkAPILimits` method is called at the end of any API request the program makes to Vault and is passed the `HttpURLConnection` data type from the API call made as the `connector` variable. It then pulls the required header information, storing them as doubles, and calculates the current percentage remaining with the below code.
 
 ```		
-                //Get headers from call response and store as doubles
-		double dailyCount = Integer.parseInt(connector.getHeaderField("X-VaultAPI-DailyLimitRemaining"));
-		double burstCount = Integer.parseInt(connector.getHeaderField("X-VaultAPI-BurstLimitRemaining"));
-		double dailyLimit = Integer.parseInt(connector.getHeaderField("X-VaultAPI-DailyLimit"));
-		double burstLimit = Integer.parseInt(connector.getHeaderField("X-VaultAPI-BurstLimit"));
+        //Get headers from call response and store as doubles
+	double dailyCount = Integer.parseInt(connector.getHeaderField("X-VaultAPI-DailyLimitRemaining"));
+	double burstCount = Integer.parseInt(connector.getHeaderField("X-VaultAPI-BurstLimitRemaining"));
+	double dailyLimit = Integer.parseInt(connector.getHeaderField("X-VaultAPI-DailyLimit"));
+	double burstLimit = Integer.parseInt(connector.getHeaderField("X-VaultAPI-BurstLimit"));
 		
-		//Write remaining limit as percentage reached
-		double dailyPercentRemaining = (dailyCount * 100) / dailyLimit;
-		double burstPrecentRemaining = (burstCount * 100) / burstLimit;
+	//Write remaining limit as percentage reached
+	double dailyPercentRemaining = (dailyCount * 100) / dailyLimit;
+	double burstPrecentRemaining = (burstCount * 100) / burstLimit;
 ```
 
 Once the remaining percentages have been calculated, a decision can be made to delay your processes when the desired percentage is remaining. The below code delays our process from continuing for 1 second if less than 50% of the Burst Limit or 25% of the Daily limit is remaining, and then checks if less than 75% of the Burst Limit or 50% of the Daily Limit is remaining and if so delays our process for 1/4 of a second. When there is more of both limits remaining then there is no delay implemented.
