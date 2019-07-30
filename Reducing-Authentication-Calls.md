@@ -1,0 +1,1 @@
+A session ID generated for a Vault environment using an authentication call remains valid as long as it is being used. When your Vault environment has a Session Duration of 20 minutes, then a token will expire after 20 minutes have passed without it being used. 
