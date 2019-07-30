@@ -13,6 +13,19 @@ This project runs in your local IDE and connects to a Vault based on your entere
 
 1. Clone or Download the sample project from GitHub.
 2. Open your IDE and import this ZIP file as a new project
-3. {more to come?}
+3. Open the `httpConnector.java` class
+4. Enter your Vault environment URL as a String on line 35, replacing the text and brackets
+
+```
+	//Enter your environment URL
+	private String environment =  "{enter your Vault URL}";
+```
+5. Enter your Vault username and password as Strings on lines 51 and 52 respectively, replacing the text and brackets
+
+```
+		//Enter user information
+		String user = "{enter your Vault username}";
+		String pass = "{enter your Vault password}";
+```
 
 This project uses `com.bauman.vaultReader.vaultReader` as the main class. This class calls the methods in `com.bauman.httpComs.httpConnector` in order to connect to Vault using the API.
