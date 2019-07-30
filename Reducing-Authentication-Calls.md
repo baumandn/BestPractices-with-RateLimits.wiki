@@ -54,3 +54,48 @@ Now `auth` can be used for all subsequent API calls, as seen in our `getVersions
 		//Set request headers
 		con.setRequestProperty("Authorization", auth);
 ```
+
+Often times once a call has been made to collect data from Vault some time will pass while this information is processed or compared to an external source, and then another API call needs to be made to Vault again as a result. In this case, your session may have expired based on your Vault environment's Session Duration setting. We can set our program to schedule making API calls to Vault using the same Authentication Token in order to keep this session active instead of having to make a new authentication call. This can be useful for tracking purposes as well, as you can make sure to have the same Session ID value in your Vault API Usage Logs for a single process. In our `vaultAuthKeepAlive` method we create a timed process that calls the `getVersions` method every 19 minutes using the currently stored Authentication Token.\
+
+```
+	public ScheduledExecutorService vaultAuthKeepAlive() throws Exception {
+		
+		System.out.println("keep alive started");
+		Runnable keepAlive = new Runnable() {
+			public void run() {
+				try {
+					System.out.println("Staying alive: " + LocalDateTime.now());
+					getVersions();
+				} catch (Exception e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
+			}
+		};
+		
+		ScheduledExecutorService exec = Executors.newScheduledThreadPool(1);
+		exec.scheduleAtFixedRate(keepAlive , 0, 19, TimeUnit.MINUTES);
+		return exec;
+
+	}
+```
+
+We then store this scheduled service data in our `main` method while performing our other desired processes, and pass it to the `vaultStopKeepAlive` method in order to stop the process once we don't need to keep it valid any longer.
+
+```
+		ScheduledExecutorService stayAlive = callMaker.vaultAuthKeepAlive();
+...
+{Perform your desired processes here. Ending with any further API calls to Vault which might need to be made}
+...
+		callMaker.vaultStopKeepAlive(stayAlive);
+```
+
+Ending our timed process.
+```
+	public void vaultStopKeepAlive(ScheduledExecutorService exec) throws Exception {
+		
+		System.out.println("keep alive stopped");	
+		exec.shutdown();
+
+	}
+```
