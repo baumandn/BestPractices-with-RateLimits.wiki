@@ -12,9 +12,9 @@ This project covers some best practices when developing in order to keep your AP
 This project runs in your local IDE and connects to a Vault based on your entered user and environment information. This uses JDK 8, [JSON.simple](https://github.com/fangyidong/json-simple), and [GSON](https://github.com/google/gson) libraries. Please note that this cannot be used in Vault environments prior to v19.2, as it references HTTP headers which were introduced with this release. 
 
 1. Clone or Download the sample project from GitHub
-2. Move it to your desired file location
-   * If using **Eclipse** select File -> Import -> Projects from Folder or Archive, Press the **Archive** button and navigate to the **BestPractices-with-RateLimits-master.zip** folder, and press Finish
-   * If using **IntelliJ**, unzip the downloaded file, select **Import Project** navigate into the **BestPractices-with-RateLimits-master** and select the **.Project** file
+2. Unzip the file in your desired location
+   * If using **Eclipse**, select File -> Import -> Projects from Folder or Archive, Press the **Directory** button and navigate to the **BestPractices-with-RateLimits-master** folder, and press **Finish**
+   * If using **IntelliJ**, select **Import Project** navigate into the **BestPractices-with-RateLimits-master** and select the **.Project** file, click through **Next** and then **Finish**
 3. Open the `httpConnector` class
 4. Enter your Vault environment URL as a String on line 28, replacing the text and brackets
 
@@ -30,4 +30,4 @@ This project runs in your local IDE and connects to a Vault based on your entere
 		String pass = "{enter your Vault password}";
 ```
 
-The main method for this project is held in `com.bauman.bestPractices.rateLimitBestPractices`, which class calls the methods in `com.bauman.httpComms.httpConnector` in order to connect to Vault using the API.
+The main method for this project is held in `com.bauman.bestPractices.rateLimitBestPractices`, which class calls methods in `com.bauman.httpComms.httpConnector` in order to connect to Vault using the API.
