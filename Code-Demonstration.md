@@ -23,7 +23,7 @@ Main method code
 
 Example output
 ```
-Sending 'GET' request to URL : https://supportvaults-integration.veevavault.com/api
+Sending 'GET' request to URL : https://{my Vault URL}.veevavault.com/api
 Response Code : 200
 Response Status: SUCCESS
 Checking API Usage
