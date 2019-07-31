@@ -9,18 +9,20 @@ This project covers some best practices when developing in order to keep your AP
 
 ***
 ## Setup
-This project runs in your local IDE and connects to a Vault based on your entered user and environment information. Please note that this cannot be used in Vault environments prior to v19.2, as it references HTTP headers which were introduced with this release. 
+This project runs in your local IDE and connects to a Vault based on your entered user and environment information. This uses JDK 8, [JSON.simple](https://github.com/fangyidong/json-simple), and [GSON](https://github.com/google/gson) libraries. Please note that this cannot be used in Vault environments prior to v19.2, as it references HTTP headers which were introduced with this release. 
 
 1. Clone or Download the sample project from GitHub
-2. Open your IDE and import this as a new Java Project
-3. Open the `httpConnector.java` class
-4. Enter your Vault environment URL as a String on line 35, replacing the text and brackets
+2. Unzip it in your desired file location
+ * If using Eclipse select File -> Import -> Projects from Folder or Archive and select the **BestPractices-with-RateLimits** folder and press Finish
+ * If using IntelliJ select **Import Project** navigate into the **BestPractices-with-RateLimits** and select the **.Project** file
+3. Open the `httpConnector` class
+4. Enter your Vault environment URL as a String on line 28, replacing the text and brackets
 
 ```
 	//Enter your environment URL
 	private String environment =  "{enter your Vault URL}";
 ```
-5. Enter your Vault username and password as Strings on lines 51 and 52 respectively, replacing the text and brackets
+5. Enter your Vault username and password as Strings on lines 44 and 45 respectively, replacing the text and brackets
 
 ```
 		//Enter user information
@@ -28,4 +30,4 @@ This project runs in your local IDE and connects to a Vault based on your entere
 		String pass = "{enter your Vault password}";
 ```
 
-This project uses `com.bauman.bestPractices.rateLimitBestPractices` to house the main method, which class calls the methods in `com.bauman.httpComms.httpConnector` in order to connect to Vault using the API.
+The main method for this project is held in `com.bauman.bestPractices.rateLimitBestPractices`, which class calls the methods in `com.bauman.httpComms.httpConnector` in order to connect to Vault using the API.
