@@ -2,5 +2,5 @@
   * [Setup](https://github.com/baumandn/Bauman-DevSupport-Exercise/wiki#setup)
   * [Code Demonstration](https://github.com/baumandn/BestPractices-with-RateLimits/wiki/Code-Demonstration)
 * Best Practice Examples
-  * [Reducing Authentication Calls](https://github.com/baumandn/Bauman-DevSupport-Exercise/wiki/Reducing-Authentication-Calls)
   * [Monitoring and regulating API request rates](https://github.com/baumandn/Bauman-DevSupport-Exercise/wiki/Monitoring-and-regulating-API-request-rates)
+  * [Reducing Authentication Calls](https://github.com/baumandn/Bauman-DevSupport-Exercise/wiki/Reducing-Authentication-Calls)
