@@ -13,8 +13,8 @@ This project runs in your local IDE and connects to a Vault based on your entere
 
 1. Clone or Download the sample project from GitHub
 2. Unzip it in your desired file location
- * If using Eclipse select File -> Import -> Projects from Folder or Archive and select the **BestPractices-with-RateLimits** folder and press Finish
- * If using IntelliJ select **Import Project** navigate into the **BestPractices-with-RateLimits** and select the **.Project** file
+   * If using Eclipse select File -> Import -> Projects from Folder or Archive and select the **BestPractices-with-RateLimits** folder and press Finish
+   * If using IntelliJ select **Import Project** navigate into the **BestPractices-with-RateLimits** and select the **.Project** file
 3. Open the `httpConnector` class
 4. Enter your Vault environment URL as a String on line 28, replacing the text and brackets
 
