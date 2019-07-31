@@ -57,7 +57,7 @@ Main method code
 
 Example response
 ```
-Staying alive: 2019-07-31T14:15:23.313
+Staying alive: YYYY-MM-DDTHH:MM:SS.ZZZ
 Sending 'GET' request to URL : https://supportvaults-integration.veevavault.com/api
 Response Code : 200
 Response Status: SUCCESS
