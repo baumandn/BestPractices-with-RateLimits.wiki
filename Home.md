@@ -9,7 +9,7 @@ This project covers some best practices when developing in order to keep your AP
 
 ***
 ## Setup
-This project runs in your local IDE and connects to a Vault based on your entered user and environment information. This uses JDK 8, [JSON.simple](https://github.com/fangyidong/json-simple), and [GSON](https://github.com/google/gson) libraries. Please note that this cannot be used in Vault environments prior to v19.2, as it references HTTP headers which were introduced with this release. 
+This project runs in your local IDE and connects to a Vault based on your entered user and environment information. This uses JDK 8, as well as the [JSON.simple](https://github.com/fangyidong/json-simple), and [GSON](https://github.com/google/gson) libraries. Here are links which from which you can download the JAR files if you prefer for [JSON.Simple](http://www.java2s.com/Code/Jar/j/Downloadjsonsimple111jar.htm) and [GSON](http://www.java2s.com/Code/Jar/g/Downloadgson222jar.htm). Please note that this cannot be used in Vault environments prior to v19.2, as it references HTTP headers which were introduced with this release. 
 
 1. Clone or Download the sample project from GitHub
 2. Unzip the file in your desired location
