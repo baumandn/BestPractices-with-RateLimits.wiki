@@ -41,16 +41,16 @@ This project runs in your local IDE and connects to a Vault based on your entere
 The main method for this project is held in `com.bauman.bestPractices.rateLimitBestPractices`, which class calls methods in `com.bauman.httpComms.httpConnector` in order to connect to Vault using the API.
 
 ### Add the External Libraries
-* Using Eclipse
-  1. Right-click your project and select **Properties**
-  2. Select **Java Build Path** and then open the  **Libraries** tab
-  3. Press the **Add External JARs** button
-       4. Navigate to the folder where you unpacked the JSON-simple and GSON JAR files
-       5. Select the JAR files and press **Apply and Close**
+**Using Eclipse**
+1. Right-click your project and select **Properties**
+2. Select **Java Build Path** and then open the  **Libraries** tab
+3. Press the **Add External JARs** button
+4. Navigate to the folder where you unpacked the JSON-simple and GSON JAR files
+5. Select the JAR files and press **Apply and Close**
 
-* Using IntelliJ
-  1. Open the File menu and select **Project Structure**
-  2. Select **Modules** and open the **Dependencies** tab
-  3. Press the Plus (+) button
-  4. Navigate to the folder where you unpacked the JSON-simple and GSON JAR files
-  5. Select the JAR files and press **Apply** and then **OK**
+**Using IntelliJ**
+1. Open the File menu and select **Project Structure**
+2. Select **Modules** and open the **Dependencies** tab
+3. Press the Plus (+) button
+4. Navigate to the folder where you unpacked the JSON-simple and GSON JAR files
+5. Select the JAR files and press **Apply** and then **OK**
