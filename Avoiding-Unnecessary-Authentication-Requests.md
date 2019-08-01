@@ -3,7 +3,7 @@ An Authentication Token generated for a Vault environment using an authenticatio
 
 ### Key Concepts
 * Storing your Authentication Token for future use
-* Keeping your Authentication Token active to reduce authentication calls
+* Keeping your Authentication Token active to avoid unnecessary authentication calls
 
 ## Active Authentication Logic
 When our `httpConnector` class is first created we declare some Private String variables in order to hold the authentication token as well as the environment URL for our subsequent API calls. 
