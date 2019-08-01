@@ -20,7 +20,7 @@ Once you've entered your environment and user information in the `httpConnector`
 
 
 ## Code Demonstration Walkthrough
-The first process performed by our main class is authenticating your user with your environment information. This is done by creating a new instance of the httpConnector class and then calling the vaultAuthGen method. This method authenticates with your Vault and then stores the authentication token in the Private String variable auth, only available to the httpConnector class.
+The first process performed by our main class is authenticating your user with your environment information. This is done by creating a new instance of the httpConnector class and then calling the vaultAuthGen method. This method authenticates with your Vault and then stores the authentication token in the Private String variable `auth`, only available to the httpConnector class.
 
 ```
 		httpConnector callMaker = new httpConnector();
