@@ -15,7 +15,23 @@ Once you've entered your environment and user information in the httpConnector c
        3. Press the Plus (+) button
        4. Navigate to the folder where you unpacked the JSON-simple and GSON JAR files
        5. Select the JAR files and press **Apply** and then **OK**
-2. 
+
+2. Run Configurations
+    * Using Eclipse
+       1. Open the Run menu and select **Run Configurations**
+       2. Double-click Java Application and enter a Name
+       3. Under Project press the **Browse* button and select **BestPractices-with-RateLimits**
+       4. Under the Main Class press the **Search** button and select **com.bauman.bestPractices.rateLimitBestPractices**
+       5. Press the **Apply** button and you are ready to run your program
+
+    * Using IntelliJ
+       1. Open the Run menu and select **Edit Configurations**
+       2. Press the Plus (+) button and select **Application**
+       3. Enter a Name and select the Configuration tab
+       4. Press the Dots (...) to the right of **Main Class**
+       5. Select **com.bauman.bestPractices.rateLimitBestPractices**
+       6. Press **Okay** and you are ready to run your program
+
 
 ## Code Demonstration Walkthrough
 The first process performed by our main class is authenticating your user with your environment information. This is done by creating a new instance of the httpConnector class and then calling the vaultAuthGen method. This method authenticates with your Vault and then stores the authentication token in the Private String variable auth, only available to the httpConnector class.
