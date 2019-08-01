@@ -4,7 +4,7 @@ The Vault API is a powerful tool which can allow you to write scripts and progra
 
 ## Introduction
 This project covers some best practices when developing in order to keep your API requests to a minimum. We will cover: 
-* Avoiding unnecessary authentication calls.
+* Avoiding unnecessary authentication requests
 * Monitoring and regulating API request rates
 
 ***
