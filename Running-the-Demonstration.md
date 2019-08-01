@@ -1,5 +1,5 @@
 ## How to Run the Project
-Once you've entered your environment and user information in the `httpConnector` class and imported the external libraries you can run the project as a Java Application in your IDE. The main method for this project is held in `com.bauman.bestPractices.rateLimitBestPractices`, which calls methods in `com.bauman.httpComms.httpConnector` in order to connect to Vault using the API.
+Once you've entered your environment and user information in the `httpConnector` class and imported the external libraries you can run the project as a Java Application in your IDE. The main method for this project is held in the `rateLimitBestPractices` class, which calls methods in the `httpConnector` class in order to connect to Vault using the API.
 
 ## Run Configurations
 
