@@ -38,8 +38,6 @@ This project runs in your local IDE and connects to a Vault based on your entere
 		String pass = "{enter your Vault password}";
 ```
 
-The main method for this project is held in `com.bauman.bestPractices.rateLimitBestPractices`, which class calls methods in `com.bauman.httpComms.httpConnector` in order to connect to Vault using the API.
-
 ### Add the External Libraries
 **Using Eclipse**
 1. Right-click your project and select **Properties**
