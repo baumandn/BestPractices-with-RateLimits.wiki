@@ -1,4 +1,4 @@
-## How to Run
+## How to Run the Project
 Once you've entered your environment and user information in the httpConnector class you can run the project as a Java Application in your IDE.
 
 * If using Eclipse
