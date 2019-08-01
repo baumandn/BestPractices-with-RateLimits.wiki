@@ -1,8 +1,21 @@
 ## How to Run the Project
 Once you've entered your environment and user information in the httpConnector class you can run the project as a Java Application in your IDE.
 
-* If using Eclipse
-1. 
+1. Add the External Libraries
+    * Using Eclipse
+       1. Right-click your project and select **Properties**
+       2. Select **Java Build Path** and then open the  **Libraries** tab
+       3. Press the **Add External JARs** button
+       4. Navigate to the folder where you unpacked the JSON-simple and GSON JAR files
+       5. Select the JAR files and press **Apply and Close**
+
+    * Using IntelliJ
+       1. Right-click your project and select **Properties**
+       2. Select **Java Build Path** and then open the  **Libraries** tab
+       3. Press the **Add External JARs** button
+       4. Navigate to the folder where you unpacked the JSON-simple and GSON JAR files
+       5. Select the JAR files and press **Apply and Close**
+ 
 
 ## Code Demonstration Walkthrough
 The first process performed by our main class is authenticating your user with your environment information. This is done by creating a new instance of the httpConnector class and then calling the vaultAuthGen method. This method authenticates with your Vault and then stores the authentication token in the Private String variable auth, only available to the httpConnector class.
