@@ -9,7 +9,7 @@ This project covers some best practices when developing in order to keep your AP
 
 ***
 ## Setup
-This project runs in your local IDE and connects to a Vault based on your entered user and environment information. This uses JDK 8, as well as the JSON-simple, and  libraries. You can download these libraries from GitHub or simply download the JAR files with the below links. Please note that this cannot be used in Vault environments prior to v19.2, as it references HTTP headers which were introduced with this release. 
+This project runs in your local IDE and connects to a Vault based on your entered user and environment information. This uses JDK 8, as well as the JSON-simple, and GSON external libraries. You can download these libraries from GitHub or simply download the JAR files with the below links. Please note that this cannot be used in Vault environments prior to v19.2, as it references HTTP headers which were introduced with this release. 
  
 * [JSON-simple GitHub](https://github.com/fangyidong/json-simple) 
 * [JSON-Simple JAR](http://www.java2s.com/Code/Jar/j/Downloadjsonsimple111jar.htm) 
