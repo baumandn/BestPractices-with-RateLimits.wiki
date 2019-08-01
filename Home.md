@@ -1,4 +1,4 @@
-The Vault API is a powerful tool which can allow you to write scripts and programs to interact and integrate with Veeva Vault. It is important to keep in mind when working with the API that Vault limits the number of API calls that can be made every 5 minutes (burst limit) and every 24 hours (daily limit). You can read more about the Vault API in our [Help Documentation](http://vaulthelp.vod309.com/wordpress/troubleshooting/about-vault-api/#about_api_transaction_limits) and [Developer Documentation](https://developer.veevavault.com/docs/#rest-api).
+The Vault API is a powerful tool which can allow you to write scripts and programs to interact and integrate with Veeva Vault. It is important to keep in mind when working with the API that Vault limits the number of API calls that can be made every 5 minutes (Burst Limit) and every 24 hours (Daily Limit). You can read more about the Vault API in our [Help Documentation](http://vaulthelp.vod309.com/wordpress/troubleshooting/about-vault-api/#about_api_transaction_limits) and [Developer Documentation](https://developer.veevavault.com/docs/#rest-api).
 
 ***
 
