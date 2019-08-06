@@ -13,7 +13,7 @@ This project runs in your local IDE and connects to a Vault based on your entere
  
 * [JSON-Simple JAR](http://www.java2s.com/Code/Jar/j/Downloadjsonsimple111jar.htm) 
 
-* [GSON JAR](http://www.java2s.com/Code/Jar/g/Downloadgson222jar.htm). 
+* [GSON JAR](http://www.java2s.com/Code/Jar/g/Downloadgson222jar.htm)
 
 
 ***
