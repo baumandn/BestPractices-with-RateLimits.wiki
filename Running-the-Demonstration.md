@@ -6,7 +6,7 @@ Once you've entered your environment and user information in the `httpConnector`
 ### Using Eclipse
 1. Open the Run menu and select **Run Configurations**
 2. Double-click Java Application and enter a Name
-3. Under Project press the **Browse* button and select **BestPractices-with-RateLimits**
+3. Under Project press the **Browse** button and select **BestPractices-with-RateLimits**
 4. Under the Main Class press the **Search** button and select **com.bauman.bestPractices.rateLimitBestPractices**
 5. Press the **Apply** button and you are ready to run your program
 
